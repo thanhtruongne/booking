@@ -10,7 +10,7 @@
             <div class="col-md-6 order-2 order-md-1 mt-4 mt-md-0 text-center text-md-start">
                 <h1 class="display-4">Studio Chuyên Nghiệp</h1>
                 <p class="lead">Đặt phòng thu âm trực tuyến dễ dàng, nhanh chóng</p>
-                <a href="{{ route('rooms.index') }}" class="btn btn-primary">
+                <a href="{{ route('rooms.index') }}" class="btn btn-primary"> 
                     Đặt phòng ngay
                 </a>
             </div>
